@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">BiodataMahasiswa</string>
+    <string name="app_name">Biodata Mahasiswa TI</string>
+    <string name="judul">📋 Biodata Mahasiswa TI</string>
+    <string name="nama">Nama Lengkap</string>
+    <string name="nim">NIM</string>
+    <string name="angkatan">Tahun Angkatan</string>
+
+    <string name="hint_nama">Contoh: Keyren Laura Avanti</string>
+    <string name="hint_nim">Contoh: 43050250086</string>
+    <string name="hint_angkatan">Contoh: 2025</string>
+
+    <string name="simpan">SIMPAN BIODATA</string>
 </resources>
